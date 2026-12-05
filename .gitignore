@@ -24,3 +24,6 @@ android/local.properties
 # el sitio), pero vive junto a la llave de firma: el APK solo se construye en
 # la maquina que tiene las dos. Se vuelve a bajar de la consola de Firebase.
 /android/app/google-services.json
+
+# Videos de /brag: se generan en la compu y no viajan al sitio.
+/brag-output*/
